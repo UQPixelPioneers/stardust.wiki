@@ -6,9 +6,10 @@ We kept track of our progress within a Canva collaborative board (similar to Mir
 
 We have organised this into weeks as demonstrated below.
 
-## Week 1
-## Week 2
-## Week 3
-## Week 4
 ## Week 5
+
+## Week 6
+## Week 7
+## Week 8
+## Week 9
 etc
