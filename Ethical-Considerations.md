@@ -15,10 +15,10 @@ Most of our project’s features are designed for individuals taking medication,
 
 Our design facilitates a need for the latest in security paradigms and technologies to ensure both responsible and correct handling of sensitive information. Further implementation would include strong encryption and authentication mechanisms. A design implication of this is not allowing the water bottle to contain any state on user data and purely act as an input/output driver” for clarity to ensure security is kept to the user’s device. We raise this issue for further design iterations and have incorporated elements into our current iteration. 
 
-# Informed Consent Risks
+## # Informed Consent Risks
 
-## [Severity: High]
-## User Group: General Users, Research Participants
+### [Severity: High]
+### User Group: General Users, Research Participants
 
 **User Impact: 3/3** Informed consent is a critical consideration both in conducting research and in the use of the app. For research participants, there is a risk that individuals may not fully understand the purpose of interviews or how their information will be used, leading to ethical concerns about autonomy. Similarly, within the app, users must clearly understand how their personal health data will be collected and who it will be shared with.
 
