@@ -88,7 +88,6 @@ Shirley created the model design for us to 3D print.
 
 **Medication Adherence Logging** - A sensor inside automatically detects and records if a user has taken their medicine.
 
-
 **Portable, adaptable to routine** -  Stardust combines an every-day water bottle with a medication storage solution. GPS tracker included for location awareness, preventing forgetfulness.
 
 
@@ -149,7 +148,7 @@ In future versions we aim to iterate on insights from users and work closely wit
 * Product Design (Feature ideation, prototyping, Figma design)
 * Promotional Materials (posters, website)
 
-### Yuki Bui - Emotional support person(me dont know wat to write qwq)
+### Yuki Bui - Developer
 * Research (Interviews, literature review)
 * Product Design (Feature ideation, Prototyping)
 * Product Development (Code)
