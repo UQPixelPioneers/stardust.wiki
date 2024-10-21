@@ -13,7 +13,10 @@ Link to prototype
 ***
 
 ## Summary
-* Insert text below *
+The design process for our ADHD medication adherence solution began with domain research on medication adherence, a global challenge. Initially focused on chronic health conditions, the team shifted to ADHD due to the lack of context-diverse, real-time, and collaborative support in existing solutions. Through surveys, interviews, and observations, key user values and needs were identified, including effective reminders, storage management, and social collaboration. 
+
+Based on these insights, we developed a social and mobile solution in the form of smart water bottle with customisable medication compartments, GPS tracking, and automatic adherence logging. Paired with a mobile app, the solution enables medication tracking, reminders, and collaborative features, allowing caregivers to send reminders and monitor progress asynchronously. Early testing showed positive feedback on the integration of the water bottle into daily routines and the social accountability features. Plans for future iterations include refining sensor positioning and improving ease of medication retrieval.
+
 ***
 
 # Design Process
