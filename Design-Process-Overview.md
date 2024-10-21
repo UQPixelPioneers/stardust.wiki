@@ -66,10 +66,17 @@ We decided to combine a smart storage solution with a digital app. This aligned 
 The team then began to ideate potential solutions both in-class together and apart, coming up with a few options, demonstrated below.
 
 [1. Angie's Proposal](https://docs.google.com/document/d/1jaGUtutE1VWW2rrQhxNyVzjTIoaQuRA1MLnvs1ol1kM/edit?usp=share_link)
+
 <img width="572" alt="Screenshot 2024-10-21 at 13 57 44" src="https://github.com/user-attachments/assets/e932a721-0fe9-4509-a5af-5a2bca59a8d4">
 
 2. Pill capsule storage
+
+![Screenshot 2024-10-21 at 15 31 11](https://github.com/user-attachments/assets/79866e9c-23fc-4669-a857-d2bce78126bc)
+
 3. Storage water bottle
+
+![Screenshot 2024-10-21 at 15 31 15](https://github.com/user-attachments/assets/1686d215-7e2e-4a23-a502-49e40feb1098)
+
 
 The subsequent discussions regarded feasibility, social and mobile aspects and how well the solutions solved user pain points. From this we agreed on an optimum design to build and test with our users.
 
@@ -89,6 +96,8 @@ Shirley created the model design for us to 3D print.
 **Medication Adherence Logging** - A sensor inside automatically detects and records if a user has taken their medicine.
 
 **Portable, adaptable to routine** -  Stardust combines an every-day water bottle with a medication storage solution. GPS tracker included for location awareness, preventing forgetfulness.
+
+![Screenshot 2024-10-21 at 15 04 26](https://github.com/user-attachments/assets/ce3ee1ec-cc3c-4e6c-8fd3-144484ed858a)
 
 
 ## Mobile Application - Prototype 1
