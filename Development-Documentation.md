@@ -1,5 +1,5 @@
 React Native Expo.
-Our project uses EXPO to build our react-native application into iOS and Android. To run you'd have to have xCode (only for iOS) or Android SDK. We chose this as it seemed the easiest way to develop polarity between the two platforms and hopefully eventually web.
+Our project uses EXPO to build our react-native application into iOS and Android. To run xCode (only for iOS) or Android SDK is required. We chose this as it seemed the easiest way to develop polarity between the two platforms and hopefully eventually web.
 ![Expo](https://github.com/user-attachments/assets/0791fbe0-40eb-4e0d-8a9c-1a14dc004ac2)
 
 The following is our project root, and below the structures are explain for components  
