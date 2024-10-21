@@ -140,18 +140,26 @@ In future versions we aim to iterate on insights from users and work closely wit
 ![team](https://github.com/user-attachments/assets/d6453ecb-7eb2-4954-b0cf-9637da8129dc)
 
 
-Grace Choo - Design Lead
+### Grace Choo - Design Lead
 * Research (Interviews, observations, literature review)
 * Design activities (User stories, user personas, empathy mapping)
 * Product Design (Feature ideation, prototyping, Figma design)
 * Promotional Materials (posters, website)
 
-Yuki Bui - Emotional support person(me dont know wat to write qwq)
+### Yuki Bui - Emotional support person(me dont know wat to write qwq)
 * Research (Interviews, literature review)
 * Product Design (Feature ideation, Prototyping)
 * Product Development (Code)
 * Ethics (Assess ethical issues)
 
+### Angela Howard - Lead Project Developer
+* Research (Interviews, Surveys, Observations)
+* Product Design (Ideation, Conceptualisation, low-fi prototyping)
+* Repository initialisation and management
+* Development Environment Setup (Native React Expo)
+* App Development (Programming)
+* Ethics evaluation
+* Made cool Pixel Art :>
 
 ***
 
