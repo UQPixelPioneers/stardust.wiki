@@ -1,0 +1,5 @@
+![Database](https://github.com/user-attachments/assets/7a584961-017a-481c-a241-c048d16dbcb3)
+![Expo](https://github.com/user-attachments/assets/0791fbe0-40eb-4e0d-8a9c-1a14dc004ac2)
+![Login](https://github.com/user-attachments/assets/c8ac5e69-2446-44d0-ae69-aaa50adf88cb)
+![ProjectRoot](https://github.com/user-attachments/assets/5d91066f-0975-40ac-8219-85e3b10df7f6)
+![RenderComponents](https://github.com/user-attachments/assets/337ba8bd-422e-47f5-9dd2-b8dc402bc83e)
