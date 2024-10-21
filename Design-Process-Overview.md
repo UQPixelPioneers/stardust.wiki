@@ -9,7 +9,7 @@
 
 ***
 
-Link to prototype
+Link to prototype & Instructions
 
 * Insert photos of prototype *
 
@@ -39,20 +39,15 @@ ADHD (Attention-Deficit/Hyperactivity Disorder) is a neurodevelopmental disorder
 
 ADHD is commonly treated with stimulants, which are effective in 70-80% of cases. (Rostain, 2024) Medication adherence can be difficult due to side effects, forgetfulness, or the need for individualised dosing. (Rostain, 2024) To boost adherence, strategies like setting reminders, integrating medication into routines, and close monitoring with healthcare providers are key. (Rostain, 2024)(ADHD Australia, 2019) (ADHD Foundation, 2024)  
 
-![info](https://github.com/user-attachments/assets/c6aef98f-465d-4cd8-a7da-91e38557379f)
-
-
 ### Survey
 
+[Survey Results](https://github.com/UQPixelPioneers/stardust/wiki/Survey)
 Our survey included a wide age range of people from age 18 - 74+. Key insights include the number of medications people take which is typically numerous. In addition, most people are taking their medication for the long term (at least 1 month). Furthermore, confidence is fairly low at 6.86 out of 10. 
 
 ### Interviews and Observations
 Key themes and values within our target audience were identified using an affinity diagram and include assistance with forgetfulness, effective reminders, storage, prescription management, healthcare information, routine integration, support system involvement, privacy and symptom tracking. 
 
 ![7](https://github.com/user-attachments/assets/404a38fe-f0a1-432d-a6f0-24e28ebf792a)
-
-
-Transcripts
 
 ## Requirements
 To determine the key requirements we created user stories which aligned with themes from research.
@@ -66,12 +61,10 @@ We decided to combine a smart storage solution with a digital app. This aligned 
 ## Design
 
 The team then began to ideate potential solutions both in-class together and apart, coming up with a few options, demonstrated below.
-<head></head><b id="docs-internal-guid-bca279cd-7fff-f8eb-4963-376e9a10fab5" style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-weight: normal;"><div dir="ltr" align="left" style="margin-left: 0pt;">
-Angie’s Proposal | Pill bottle | Waterbottle
--- | -- | --
-*Diagram* *Include a link to Angie’s google doc* |   |  
 
-</div></b>
+[1. Angie's Proposal](https://docs.google.com/document/d/1jaGUtutE1VWW2rrQhxNyVzjTIoaQuRA1MLnvs1ol1kM/edit?usp=share_link)
+2. Pill capsule storage
+3. Storage water bottle
 
 The subsequent discussions regarded feasibility, social and mobile aspects and how well the solutions solved user pain points. From this we agreed on an optimum design to build and test with our users.
 
@@ -87,11 +80,13 @@ Shirley created the model design for us to 3D print.
 
 ### Features
 **Storage Compartment and Access** -  Users can alter the number of compartments for their medication depending on their regime and preferences. Users can retrieve their medication with a new system to pop the medication out instead of reaching inside.
-*Photo* 
+
 **Medication Adherence Logging** - A sensor inside automatically detects and records if a user has taken their medicine.
-*Photo* 
-**Portable, adaptable to routine** -  Stardust combines an every-day water bottle with a medication storage solution. GPS tracker included to monitor the water bottle location, preventing forgetfulness.
-*Photo* 
+
+
+**Portable, adaptable to routine** -  Stardust combines an every-day water bottle with a medication storage solution. GPS tracker included for location awareness, preventing forgetfulness.
+
+
 ## Mobile Application - Prototype 1
 ### Design
 To create our mobile application, we consulted our user stories and existing applications to create a sitemap of pages and features. 
@@ -103,7 +98,7 @@ To create our mobile application, we consulted our user stories and existing app
 Initial sketches were created before moving into Figma for following versions.
 ![dd](https://github.com/user-attachments/assets/cccadd27-a540-4566-a6af-7c4a6ae4bf22)
 
-$Figma
+<img width="5214" alt="Frame 4" src="https://github.com/user-attachments/assets/2b410270-91b9-4f9c-958a-b4e7a6e13084">
 
 ### Development
 Need stuff here!!!$$
@@ -111,29 +106,37 @@ Need stuff here!!!$$
 ### Features
 **Healthcare Information and Support **- Users can view information about their medications. In addition, they can review their appointment schedule, check prescription details and view information from past consultations.
 
-*Photo of screens* 
+<img width="3792" alt="heal" src="https://github.com/user-attachments/assets/b7195509-8cb2-45d8-8ac6-8815b373870e">
+
 
 **Medication Tracking** - Users are reminded to take their medication via the app and can view their medication adherence. Users can easily track their own and others’ progress over time.
 
-*Photo of screens*
+![d](https://github.com/user-attachments/assets/56ea0ea2-13eb-4866-8cb2-b5d72de5d4cd)
  
 **Social Collaboration** - Social, collaborative features, allow trusted family, friends or caregivers to send reminders or support. Activity tracing allows users to check in asynchronously.
+
+![wefw](https://github.com/user-attachments/assets/841250dc-b96d-4ff1-8325-055edea810db)
+
+## Ethical Consideration
+As outlined [here](https://github.com/UQPixelPioneers/stardust/wiki/Ethical-Considerations) there are a number of ethical considerations we have closely considered throughout our process. 
 
 ## Testing and evaluation
 Our testing methodology prior to the exhibition involved a scenario walkthrough and the think-aloud methods with two participants who were asked complete two tasks:
 ### 1. Check a family member's medication status and use the reminder system.
 ### 2. Take their medication and view their adherence update in the app
 
-While a diary study was considered, we opted against it as we believe it would be ethically premature to involve consumers without deeper health professional input. 
+While a diary study was considered, we opted against it as we believe it would be ethically premature to involve consumers without deeper health professional input at our current stage. 
 
 The social aspects of the app, particularly its collaborative and accountability features, were well-received. One participant appreciated how easy it was to check if a family member had taken their medication using asynchronous activity tracing: _"I love that I can check in without actually having to call her. It makes it easier for me to stay in the loop without feeling like I'm pestering them."_ Another noted,_ “I get to be more involved in their care”_ reflecting a sense of accountability for both themselves and their family members.
 Participants also valued the location-aware and portable features. The bottle’s integration into daily routines was a highlight for one user: _"It makes taking my meds feel less like a chore. Plus, having the water right there is a game-changer."_ The app's ability to log medication automatically, reducing cognitive load, was another point of praise: _“It’s already logged that I took it. That’s super convenient!.” _
-In future versions we aim to iterate on insights from users. An example could be the usability concerns regarding extracting medication. We have designed a future version making this easier while also reconsidering the sensor positioning to make it harder to ‘fake’ taking medication. 
-![Uploading wed.png…]()
+In future versions we aim to iterate on insights from users and work closely with health professionals. An example could be the usability concerns regarding extracting medication. We have designed a future version making this easier while also reconsidering the sensor positioning to make it harder to ‘fake’ taking medication. 
 
-
+![wed](https://github.com/user-attachments/assets/826f985f-5b9d-41ee-97bf-5e0faf1a620f)
 
 ## Team
+![team](https://github.com/user-attachments/assets/d6453ecb-7eb2-4954-b0cf-9637da8129dc)
+
+
 Grace Choo - Design Lead
 * Research (Interviews, observations, literature review)
 * Design activities (User stories, user personas, empathy mapping)
