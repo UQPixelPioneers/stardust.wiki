@@ -163,6 +163,13 @@ In future versions we aim to iterate on insights from users and work closely wit
 * Ethics evaluation
 * Made cool Pixel Art :>
 
+
+## Liang Yuan – Product Designer
+* product designer (think about function and mechanism for products)
+* industrial designer ( focus on actually doing physical prototype and final products)
+* research (interview, survey, evaluate user testing result)
+* design process(ideation, low fidelity prototype, product poster)
+
 ***
 
 # References
