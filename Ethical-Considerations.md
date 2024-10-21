@@ -31,8 +31,8 @@ With proper and rigorous quality control, the frequency of this consideration sh
 In response to the identified risks of combining electronics with the water bottle, we introduced what we feel is an innovative solution of having a moisture sensor that alerts users to potential leaks. This proactive solution not only addresses safety concerns but also represents a novel approach to alerting users to their device’s state. Further considerations will certainly be needed as the design progresses through additional iterations. We propose a clear separation between water and the electrical components at the base of the design, as well as ensuring good material choices, such as using non-conductive materials on the outside of the bottle for user safety. Lastly, ensuring power requirements of the design should further enhance safety and the impact of incidents.
 
 ## Gamification of Medicine Intake
-## [Severity: Medium to High]
-## User Group: Young Users and Competitive Individuals
+### ## [Severity: Medium to High]
+### ## User Group: Young Users and Competitive Individuals
 
 **User Impact: 3/3**
 Young users or highly competitive individuals may seek to engage more with the gamified aspects of the app, leading to a potential risk in mismanaging the use of medication (such as overuse, or not being truthful on schedules). This could present a significant health risk for users and as such we want to avoid gamification where possible.
