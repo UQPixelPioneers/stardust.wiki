@@ -1,11 +1,9 @@
-Welcome to the Stardust wiki! ✨ By the Pixel Pioneers.
+Welcome to the Stardust wiki! ✨
 
-[Design Process Overview](https://github.com/UQPixelPioneers/stardust/wiki/Design-Process-Overview)
+This documentation contains the following sections (which can also be found on the sidebar):[Design Process Overview](https://github.com/UQPixelPioneers/stardust/wiki/Design-Process-Overview), [Development Documentation](https://github.com/UQPixelPioneers/stardust/wiki/Development-Documentation), [Ethical Considerations](https://github.com/UQPixelPioneers/stardust/wiki/Ethical-Considerations), [Ongoing Documentation](https://github.com/UQPixelPioneers/stardust/wiki/Ongoing-Documentation), [Other Promotional Materials](https://github.com/UQPixelPioneers/stardust/wiki/Other-Promotional-Materials), [Survey](https://github.com/UQPixelPioneers/stardust/wiki/Survey).
 
-[Development Documentation](https://github.com/UQPixelPioneers/stardust/wiki/Development-Documentation)
+Thanks for the amazing semester peers and staff team!
 
-[Ethical Considerations](https://github.com/UQPixelPioneers/stardust/wiki/Ethical-Considerations)
+_\~Pixel Pioneers\~_
 
-[Ongoing Documentation](https://github.com/UQPixelPioneers/stardust/wiki/Ongoing-Documentation)
 
-[Other Promotional Materials](https://github.com/UQPixelPioneers/stardust/wiki/Other-Promotional-Materials)
