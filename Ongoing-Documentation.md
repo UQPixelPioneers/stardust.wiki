@@ -37,4 +37,6 @@ We have organised this into weeks as demonstrated below.
 ![hvkj](https://github.com/user-attachments/assets/89711f1c-746d-461f-bf95-8b32790f22a2)
 
 ## Week 12
+![DECO3500-19](https://github.com/user-attachments/assets/fe9eed47-4435-405d-afe8-10eaf0ae8837)
+
 
