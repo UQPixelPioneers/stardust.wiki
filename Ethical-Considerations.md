@@ -7,12 +7,11 @@ Most of our project’s features are designed for individuals taking medication,
 ### [Severity: Medium to High]
 ### User Group: General Users
 
-**User Impact: 3/3**
-Given the sensitive nature of our project and subsequent data - such as users specific medications, routines, and appointments - there is a significant risk of breaching user privacy. This could lead to a loss of trust, discouraging users from engaging with our design. To mitigate this risk and facilitate security with users there is a requirement for robust data protection measures and transparency.
-**Legal Concerns: ⅔**
-The privacy laws in Australia specifically - and globally in general - would ensure that the incorrect handling of medical information poses a legal concern if not properly addressed.
-**Frequency: 3/3**
-An argument can be made that our rating is too high for frequency, but we operate on the assumption that there is a constant threat to data security - which necessitates continuous vigilance. 
+**User Impact: 3/3** Given the sensitive nature of our project and subsequent data - such as users specific medications, routines, and appointments - there is a significant risk of breaching user privacy. This could lead to a loss of trust, discouraging users from engaging with our design. To mitigate this risk and facilitate security with users there is a requirement for robust data protection measures and transparency.
+
+**Legal Concerns: ⅔** The privacy laws in Australia specifically - and globally in general - would ensure that the incorrect handling of medical information poses a legal concern if not properly addressed.
+
+**Frequency: 3/3** An argument can be made that our rating is too high for frequency, but we operate on the assumption that there is a constant threat to data security - which necessitates continuous vigilance. 
 
 Our design facilitates a need for the latest in security paradigms and technologies to ensure both responsible and correct handling of sensitive information. Further implementation would include strong encryption and authentication mechanisms. A design implication of this is not allowing the water bottle to contain any state on user data and purely act as an input/output driver” for clarity to ensure security is kept to the user’s device. We raise this issue for further design iterations and have incorporated elements into our current iteration. 
 
@@ -22,8 +21,10 @@ Our design facilitates a need for the latest in security paradigms and technolog
 
 **User Impact: 3/3**
 Safety concerns arise for users with limited mobility or motor skills due to potential water-electronics interactions, necessitating proactive design measures.
+
 **Legal Concerns: 3/3**
 The design of a water bottle integrating sensors and motors requires careful attention to safety standards, such as AS/NZS 60509 (for protection against water ingress) and IEC 60335-1 (for the safety of electrical appliances). There is a responsibility that our design doesn’t bring harm to its users. 
+
 **Frequency: ⅓**
 With proper and rigorous quality control, the frequency of this consideration should be low across all users, but the potential severity for at-risk groups demands increased attention.
 
@@ -36,8 +37,10 @@ In response to the identified risks of combining electronics with the water bott
 
 **User Impact: 3/3**
 Young users or highly competitive individuals may seek to engage more with the gamified aspects of the app, leading to a potential risk in mismanaging the use of medication (such as overuse, or not being truthful on schedules). This could present a significant health risk for users and as such we want to avoid gamification where possible.
+
 **Legal Concerns: 2/3**
 Our design could face legal challenges if gamification is proven to lead to harmful behaviours (overmedication in our case) This is especially concerning for younger users, who are more likely to interact with competitive elements.
+
 **Frequency: 2/3**
 As the gamification of most features are integral to user interaction, the likelihood of this issue arising if mishandled is moderate for this user group.
 
@@ -49,8 +52,10 @@ The use of competitive elements have been avoided to ensure that young or compet
 
 **User Impact: 1/3**
 We identified that as this domain is highly personal, frequent users will want an outlet to voice their concerns or issues with the design. The absence of a feedback mechanism might lead to frustration, particularly for this group. The impact is low - but it's important to consider.
+
 **Legal Concerns: 0/3**
 This concern hasn’t identified any significant legal risk outside of “customer guarantees”, however as this design proposal is not’ considering marketability this is outside of scope.
+
 **Frequency: 2/3**
 Regular users will likely encounter any issues often due to frequent use and may find aspects of the design they want to improve or report.
 
