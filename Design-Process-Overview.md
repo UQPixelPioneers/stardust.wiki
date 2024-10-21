@@ -6,6 +6,7 @@
 ![1](https://github.com/user-attachments/assets/0f894234-21dd-4b4b-9a2c-1ad158ea1736)
 
 [Stardust Website](https://gracechoo.my.canva.site/deco3500)
+
 [Other Promotional Materials](https://github.com/UQPixelPioneers/stardust/wiki/Other-Promotional-Materials)
 
 ***
