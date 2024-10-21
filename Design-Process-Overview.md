@@ -3,7 +3,7 @@
 ***
 
 ## Trade Show Promotional Materials
-[deco3500posters.pdf](https://github.com/user-attachments/files/17453252/deco3500posters.pdf)
+![1](https://github.com/user-attachments/assets/0f894234-21dd-4b4b-9a2c-1ad158ea1736)
 
 [Stardust Website](https://gracechoo.my.canva.site/deco3500)
 
