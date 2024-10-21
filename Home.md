@@ -8,3 +8,4 @@ Welcome to the Stardust wiki! ✨ By the Pixel Pioneers.
 
 [Ongoing Documentation](https://github.com/UQPixelPioneers/stardust/wiki/Ongoing-Documentation)
 
+[Other Promotional Materials](https://github.com/UQPixelPioneers/stardust/wiki/Other-Promotional-Materials)
