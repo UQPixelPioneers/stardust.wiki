@@ -1,7 +1,7 @@
-Welcome to the stardust wiki!
+Welcome to the Stardust wiki! ✨ By the Pixel Pioneers.
 
-Design Process Overview
+[Design Process Overview](https://github.com/UQPixelPioneers/stardust/wiki/Design-Process-Overview)
 
-Ongoing Documentation
+[Ongoing Documentation](https://github.com/UQPixelPioneers/stardust/wiki/Ongoing-Documentation)
 
 [Ethical Considerations](https://github.com/UQPixelPioneers/stardust/wiki/Ethical-Considerations)
