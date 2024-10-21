@@ -66,6 +66,8 @@ We decided to combine a smart storage solution with a digital app. This aligned 
 The team then began to ideate potential solutions both in-class together and apart, coming up with a few options, demonstrated below.
 
 [1. Angie's Proposal](https://docs.google.com/document/d/1jaGUtutE1VWW2rrQhxNyVzjTIoaQuRA1MLnvs1ol1kM/edit?usp=share_link)
+<img width="572" alt="Screenshot 2024-10-21 at 13 57 44" src="https://github.com/user-attachments/assets/e932a721-0fe9-4509-a5af-5a2bca59a8d4">
+
 2. Pill capsule storage
 3. Storage water bottle
 
