@@ -31,9 +31,7 @@ We have organised this into weeks as demonstrated below.
 
 ## Week 11
 ![999](https://github.com/user-attachments/assets/7fe5a017-ec28-48d0-a6bf-2c48f05dcd50)
-![hyvi](https://github.com/user-attachments/assets/f22c563a-e4cf-4141-921f-96ac9818291a)
 <img width="5214" alt="Frame 4" src="https://github.com/user-attachments/assets/a769ba76-8b36-4ebf-b62b-08e5e3d77ea6">
-![hyvi](https://github.com/user-attachments/assets/964237a0-1ed0-4e6b-ae51-7968a55bf94b)
 
 
 
