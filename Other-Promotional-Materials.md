@@ -1,4 +1,4 @@
-For our exhibition posters we continued the theme of orange and purple gradient. Two colours which are commonly used to represent ADHD.
+For our exhibition posters we continued using the gradient between of orange and purple. These colours are commonly associated with ADHD, our domain.
 
 ![2](https://github.com/user-attachments/assets/d51da7ce-d81e-4fd9-a9b6-e05731d82033)
 ![12](https://github.com/user-attachments/assets/f3e5f676-901c-4776-8d8d-0b6d691c496f)
