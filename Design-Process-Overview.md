@@ -2,7 +2,10 @@
 
 ***
 
-## Tradeshow Promotional Materials
+## Trade Show Promotional Materials
+[deco3500posters.pdf](https://github.com/user-attachments/files/17453252/deco3500posters.pdf)
+
+[Stardust Website](https://gracechoo.my.canva.site/deco3500)
 
 ***
 
@@ -34,24 +37,31 @@ To answer this we continued background research and engaged closely with our tar
 ### Background Research
 ADHD (Attention-Deficit/Hyperactivity Disorder) is a neurodevelopmental disorder marked by inattention, hyperactivity, and impulsivity, with symptoms like difficulty focusing, forgetfulness, and restlessness. (ADHD Foundation, 2024)(National Institute of Mental Health, 2024) Effective design for ADHD must minimise distractions, simplify navigation, and use accessible colour schemes while reducing clutter. (Anthony, 2023)
 
-
 ADHD is commonly treated with stimulants, which are effective in 70-80% of cases. (Rostain, 2024) Medication adherence can be difficult due to side effects, forgetfulness, or the need for individualised dosing. (Rostain, 2024) To boost adherence, strategies like setting reminders, integrating medication into routines, and close monitoring with healthcare providers are key. (Rostain, 2024)(ADHD Australia, 2019) (ADHD Foundation, 2024)  
+
+![info](https://github.com/user-attachments/assets/c6aef98f-465d-4cd8-a7da-91e38557379f)
+
 
 ### Survey
 
-Summary of findings
+Our survey included a wide age range of people from age 18 - 74+. Key insights include the number of medications people take which is typically numerous. In addition, most people are taking their medication for the long term (at least 1 month). Furthermore, confidence is fairly low at 6.86 out of 10. 
 
 ### Interviews and Observations
-Key themes and values within our target audience are assistance with forgetfulness, effective reminders, storage, prescription management, healthcare information, routine integration, support system involvement, privacy and symptom tracking. 
+Key themes and values within our target audience were identified using an affinity diagram and include assistance with forgetfulness, effective reminders, storage, prescription management, healthcare information, routine integration, support system involvement, privacy and symptom tracking. 
+
+![7](https://github.com/user-attachments/assets/404a38fe-f0a1-432d-a6f0-24e28ebf792a)
+
 
 Transcripts
 
 ## Requirements
 To determine the key requirements we created user stories which aligned with themes from research.
 
-*Photo of user stories*
+![15](https://github.com/user-attachments/assets/b7a7ff91-edca-44d8-a791-316e05bcd162)
 
 We decided to combine a smart storage solution with a digital app. This aligned with themes and values outlined through user input, as shown below.
+
+![16](https://github.com/user-attachments/assets/af87af1d-6c96-45a5-a828-2a51dc9311e9)
 
 ## Design
 
@@ -67,8 +77,13 @@ The subsequent discussions regarded feasibility, social and mobile aspects and h
 
 ## Water Bottle - Prototype 1
 ### Design
-Based on the user stories and the values of our target audience, we determined that the design would take the shape and form of a typical water bottle. It would have space for water and a customisable number of medication storage compartments. It would also be location-aware, to help track its whereabouts. A twist opening with integrated sensors would automatically track medication adherence. After group discussions and sketches, we developed a design that incorporated all of these features. Shirley created the model design for us to 3D print.
-*3D Model photo* *Initial Sketches*
+Based on the user stories and the values of our target audience, we determined that the design would take the shape and form of a typical water bottle. It would have space for water and a customisable number of medication storage compartments. It would also be location-aware, to help track its whereabouts. A twist opening with integrated sensors would automatically track medication adherence. After group discussions and sketches, we developed a design that incorporated all of these features. 
+
+![wef](https://github.com/user-attachments/assets/f8a4d57b-0742-4975-975f-34f568b3d711)
+
+Shirley created the model design for us to 3D print.
+![dw](https://github.com/user-attachments/assets/ee532ae6-f101-471b-8c23-3c524e8d2660)
+
 
 ### Features
 **Storage Compartment and Access** -  Users can alter the number of compartments for their medication depending on their regime and preferences. Users can retrieve their medication with a new system to pop the medication out instead of reaching inside.
@@ -79,11 +94,20 @@ Based on the user stories and the values of our target audience, we determined t
 *Photo* 
 ## Mobile Application - Prototype 1
 ### Design
-To create our mobile application, we consulted the user stories to create a sitemap of pages and features. Initial sketches were created before moving into Figma for following versions.
+To create our mobile application, we consulted our user stories and existing applications to create a sitemap of pages and features. 
+![16](https://github.com/user-attachments/assets/3de94349-84c5-422f-9b13-98d23766ed39)
+![wedw](https://github.com/user-attachments/assets/8319e4b6-5257-4537-a269-bef604a954ca)
 
-*Photos of sketches, medium and high fidelity* 
+![6](https://github.com/user-attachments/assets/63a7d92d-5e02-4903-b4f9-3d96d454f399)
+
+Initial sketches were created before moving into Figma for following versions.
+![dd](https://github.com/user-attachments/assets/cccadd27-a540-4566-a6af-7c4a6ae4bf22)
+
+$Figma
+
 ### Development
 Need stuff here!!!$$
+
 ### Features
 **Healthcare Information and Support **- Users can view information about their medications. In addition, they can review their appointment schedule, check prescription details and view information from past consultations.
 
@@ -97,12 +121,17 @@ Need stuff here!!!$$
 
 ## Testing and evaluation
 Our testing methodology prior to the exhibition involved a scenario walkthrough and the think-aloud methods with two participants who were asked complete two tasks:
-Check a family member's medication status and use the reminder system.
-Take their medication and view their adherence update in the app
+### 1. Check a family member's medication status and use the reminder system.
+### 2. Take their medication and view their adherence update in the app
+
 While a diary study was considered, we opted against it as we believe it would be ethically premature to involve consumers without deeper health professional input. 
-The social aspects of the app, particularly its collaborative and accountability features, were well-received. One participant appreciated how easy it was to check if a family member had taken their medication using asynchronous activity tracing: "I love that I can check in without actually having to call her. It makes it easier for me to stay in the loop without feeling like I'm pestering them." Another noted, “I get to be more involved in their care” reflecting a sense of accountability for both themselves and their family members.
-Participants also valued the location-aware and portable features. The bottle’s integration into daily routines was a highlight for one user: "It makes taking my meds feel less like a chore. Plus, having the water right there is a game-changer." The app's ability to log medication automatically, reducing cognitive load, was another point of praise: “It’s already logged that I took it. That’s super convenient!.” 
+
+The social aspects of the app, particularly its collaborative and accountability features, were well-received. One participant appreciated how easy it was to check if a family member had taken their medication using asynchronous activity tracing: _"I love that I can check in without actually having to call her. It makes it easier for me to stay in the loop without feeling like I'm pestering them."_ Another noted,_ “I get to be more involved in their care”_ reflecting a sense of accountability for both themselves and their family members.
+Participants also valued the location-aware and portable features. The bottle’s integration into daily routines was a highlight for one user: _"It makes taking my meds feel less like a chore. Plus, having the water right there is a game-changer."_ The app's ability to log medication automatically, reducing cognitive load, was another point of praise: _“It’s already logged that I took it. That’s super convenient!.” _
 In future versions we aim to iterate on insights from users. An example could be the usability concerns regarding extracting medication. We have designed a future version making this easier while also reconsidering the sensor positioning to make it harder to ‘fake’ taking medication. 
+![Uploading wed.png…]()
+
+
 
 ## Team
 Grace Choo - Design Lead
