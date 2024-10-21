@@ -7,6 +7,8 @@ We kept track of our progress within a Canva collaborative board (similar to Mir
 We have organised this into weeks as demonstrated below.
 
 ## Week 5
+![DECO3500-22](https://github.com/user-attachments/assets/357164bc-8db4-450c-9369-f27a44b1a1c3)
+[A1-Medication-Adherence.pdf](https://github.com/user-attachments/files/17456276/A1-Medication-Adherence.pdf)
 
 ## Week 6
 ![DECO3500-2](https://github.com/user-attachments/assets/f387e3a0-02ec-4d48-b441-cfd96d9a66b3)
