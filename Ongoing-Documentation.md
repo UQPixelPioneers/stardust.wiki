@@ -15,8 +15,18 @@ We have organised this into weeks as demonstrated below.
 ![DECO3500-2](https://github.com/user-attachments/assets/f387e3a0-02ec-4d48-b441-cfd96d9a66b3)
 ![DECO3500-3](https://github.com/user-attachments/assets/4c71130b-218e-40ee-9f47-f1cdc855fc49)
 ## Week 7
+![DECO3500-4](https://github.com/user-attachments/assets/b08f5d57-e568-41a4-986d-06f3c184be4a)
+![DECO3500-5](https://github.com/user-attachments/assets/bf3280d4-76bd-43e4-b5e2-af6e9c2d87b6)
 ## Week 8
+![DECO3500-6](https://github.com/user-attachments/assets/d31fc547-ab6a-41e5-b24e-9184067c08ce)
 ## Week 9
+![DECO3500-7](https://github.com/user-attachments/assets/49fa84e
+![DECO3500-8](https://github.com/user-attachments/assets/a81b4194-885f-424c-ba4a-0af7e2c2e8f3)
+![DECO3500-9](https://github.com/user-attachments/assets/101f7cb4-ea24-4f85-b778-4d985b84064d)
+![DECO3500-11](https://github.com/user-attachments/assets/623fdd0b-41e3-4cea-852a-5bb0c27754b5)
+
+
+
 ## Week 10
 ## Week 11
 ## Week 12
