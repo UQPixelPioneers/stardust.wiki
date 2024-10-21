@@ -22,10 +22,11 @@ We have organised this into weeks as demonstrated below.
 ![DECO3500-11](https://github.com/user-attachments/assets/623fdd0b-41e3-4cea-852a-5bb0c27754b5)
 ## Week 10
 ![DECO3500-12](https://github.com/user-attachments/assets/6cde1ef2-7f6a-4433-b9ae-fb81ae1b9279)
-
+![2efd2](https://github.com/user-attachments/assets/02c46e1c-c5ce-45f9-bf02-8336250141f9)
 
 
 ## Week 11
+
 ## Week 12
 ## Week 13
 
