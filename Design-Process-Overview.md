@@ -106,7 +106,8 @@ Initial sketches were created before moving into Figma for following versions.
 <img width="5214" alt="Frame 4" src="https://github.com/user-attachments/assets/2b410270-91b9-4f9c-958a-b4e7a6e13084">
 
 ### Development
-Need stuff here!!!$$
+Development was conducted collaboratively using GitHub and React Native.
+
 
 ### Features
 **Healthcare Information and Support **- Users can view information about their medications. In addition, they can review their appointment schedule, check prescription details and view information from past consultations.
