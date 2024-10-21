@@ -6,10 +6,6 @@ We kept track of our progress within a Canva collaborative board (similar to Mir
 
 We have organised this into weeks as demonstrated below.
 
-## Week 1
-## Week 2
-## Week 3
-## Week 4
 ## Week 5
 ## Week 6
 ![DECO3500-2](https://github.com/user-attachments/assets/f387e3a0-02ec-4d48-b441-cfd96d9a66b3)
@@ -20,14 +16,15 @@ We have organised this into weeks as demonstrated below.
 ## Week 8
 ![DECO3500-6](https://github.com/user-attachments/assets/d31fc547-ab6a-41e5-b24e-9184067c08ce)
 ## Week 9
-![DECO3500-7](https://github.com/user-attachments/assets/49fa84e
+![DECO3500-7](https://github.com/user-attachments/assets/a04574d4-3498-47b0-8c02-dc24cea1134c)
 ![DECO3500-8](https://github.com/user-attachments/assets/a81b4194-885f-424c-ba4a-0af7e2c2e8f3)
 ![DECO3500-9](https://github.com/user-attachments/assets/101f7cb4-ea24-4f85-b778-4d985b84064d)
 ![DECO3500-11](https://github.com/user-attachments/assets/623fdd0b-41e3-4cea-852a-5bb0c27754b5)
-
-
-
 ## Week 10
+![DECO3500-12](https://github.com/user-attachments/assets/6cde1ef2-7f6a-4433-b9ae-fb81ae1b9279)
+
+
+
 ## Week 11
 ## Week 12
 ## Week 13
