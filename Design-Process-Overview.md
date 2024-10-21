@@ -107,7 +107,7 @@ Initial sketches were created before moving into Figma for following versions.
 
 ### Development
 Development was conducted collaboratively using GitHub and React Native.
-
+[More about development](https://github.com/UQPixelPioneers/stardust/wiki/Development-Documentation)
 
 ### Features
 **Healthcare Information and Support **- Users can view information about their medications. In addition, they can review their appointment schedule, check prescription details and view information from past consultations.
