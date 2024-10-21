@@ -16,7 +16,10 @@ We have organised this into weeks as demonstrated below.
 ![DECO3500-3](https://github.com/user-attachments/assets/4c71130b-218e-40ee-9f47-f1cdc855fc49)
 ## Week 7
 ## Week 8
-##
-##
+## Week 9
+## Week 10
+## Week 11
+## Week 12
+## Week 13
 
 etc
